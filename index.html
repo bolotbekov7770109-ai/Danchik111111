@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Аркан Тартыш Онлайн</title>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="lobby">
+    <h1>АРКАН ТАРТЫШ ОНЛАЙН</h1>
+    <div class="selector">
+        <div class="player-card selected" id="c1" onclick="pick(1)"><span>♂️</span><br>Оюнчу 1</div>
+        <div class="player-card" id="c2" onclick="pick(2)"><span>♀️</span><br>Оюнчу 2</div>
+    </div>
+    <button id="start-btn" onclick="ready()">ОЮНГА КИРҮҮ</button>
+</div>
+
+<div id="game-stage">
+    <div id="rope-container"><div id="center-flag"></div></div>
+    <div class="zone" id="top-zone">
+        <div class="q-box" id="q-text">Суроо жүктөлүүдө...</div>
+        <div class="options" id="opt-box"></div>
+    </div>
+    <div class="zone" id="bottom-zone">
+        <div style="font-size: 40px;" id="my-emoji">♂️</div>
+        <p id="player-label">Оюнчу: 1</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
